@@ -1,0 +1,7 @@
+pip install fastapi uvicorn python-dotenv pydantic-settings
+
+pip install pydantic-settings python-dotenv
+
+pip install google-generativeai
+
+pip install google-genai
